@@ -2,7 +2,7 @@
   "name": "rankcontrol",
   "version": "0.35.0",
   "description": "Run your RankControl SEO workspace from Claude: plan and publish articles, track AI visibility and rankings, and run link-building outreach.",
-  "icon": "icon.png",
+  "icon": ".claude-plugin/icon.png",
   "author": {
     "name": "RankControl",
     "url": "https://rctrl.com"
